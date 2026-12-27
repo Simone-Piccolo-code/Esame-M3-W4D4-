@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esame Netflix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar md:navbar-expand bg-transparent" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand netflixLogo" href="#"><img class="img-fluid"
+                        src="./assets/imgs/Netflix_Logo_RGB.png" alt="logoNetflix"></a>
+
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#navbarDarkDrawer" aria-controls="navbarDarkDrawer" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end" id="navbarDarkDrawer" aria-labelledby="navbarDarkDrawerLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarDarkDrawerLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+
+                    <div class="drawer-body mb-2 md:mb-0">
+                        <ul class="nav navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="#">Home</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">TV Shows</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Movies</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Recently Added</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">My List</a>
+                            </li>
+                        </ul>
+
+                        <div class="d-flex align-items-center gap-5">
+                            <ion-icon name="search"></ion-icon>
+                            <a class="nav-link" href="#">KIDS</a>
+                            <ion-icon name="notifications"></ion-icon>
+
+                            <div class="d-flex align-items-center gap-1 text-white profileImg">
+                                <img class="img-fluid"
+                                    src="https://images.trvl-media.com/localexpert/1790496/71d84da1-ebdb-49a6-a1e2-75936c03475f.jpg?impolicy=resizecrop&rw=1005&rh=565"
+                                    alt="">
+                                <ion-icon name="chevron-down-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="mt-5">
+
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-1">
+                <h2>TV Shows</h2>
+
+                <div class="d-flex align-items-center genresBtn">
+                    <button class="btn-solid bg-transparent p-0" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        Genres
+                    </button>
+                    <div class="menu">
+                        <a class="menu-item" href="#">Menu item 1</a>
+                        <a class="menu-item" href="#">Menu item 2</a>
+                        <a class="menu-item" href="#">Menu item 3</a>
+                    </div>
+                    
+                    <ion-icon name="chevron-down-outline"></ion-icon>
+                </div>
+            </div>
+
+            <div class="d-flex align-items-center">
+                <ion-icon class="iconTvShows" name="list-outline"></ion-icon>
+                <ion-icon class="iconTvShows" name="apps"></ion-icon>
+            </div>
+        </div>
+
+        <section id="trendingNow" class="container-fluid mt-10">
+            <h4>Trending Now</h4>
+            
+            <div class="movies-row-wrap">
+
+                <div class="movies-row row">
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/1.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/2.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/3.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/4.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/5.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/6.png" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="watchAgain" class="container-fluid mt-10">
+            <h4>Watch It Again</h4>
+            
+            <div class="movies-row-wrap">
+
+                <div class="movies-row row">
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/6.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/7.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/8.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/9.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/10.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/11.png" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="newReleases" class="container-fluid mt-10">
+            <h4>New Releases</h4>
+            
+            <div class="movies-row-wrap">
+
+                <div class="movies-row row">
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/12.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/13.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/14.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/15.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/16.png" alt="">
+                    </div>
+
+                    <div class="movies sm:col-6 md:col-4 lg:col-3">
+                        <img src="./assets/imgs/movies/17.png" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div id="totalFooter">
+            <div class="iconsFooter">
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+            </div>
+
+
+            <div class="contact row">
+                <ul class="sm:col-6 md:col-4 lg:col-3">
+                    <li>Audio and Subtitles</li>
+                    <li>Media Center</li>
+                    <li> Privacy</li>
+                    <li>Contact Us</li>
+                </ul>
+
+                <ul class="sm:col-6 md:col-4 lg:col-3">
+                    <li>Audio Description</li>
+                    <li>Investor Relations</li>
+                    <li>Legal Notices</li>
+                </ul>
+
+                <ul class="sm:col-6 md:col-4 lg:col-3">
+                    <li>Help Center</li>
+                    <li>Jobs</li>
+                    <li>Cookie Preferences</li>
+                </ul>
+
+                <ul class="sm:col-6 md:col-4 lg:col-3">
+                    <li>Gift Cards</li>
+                    <li>Terms of Use</li>
+                    <li>Corporate Information</li>
+                </ul>
+            </div>
+
+
+            <button>Service Code</button>
+
+            <p>&copy; 1997-2019 Netflix, Inc. {i-xxxxxxxx}</p>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+
+
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

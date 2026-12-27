@@ -1,0 +1,87 @@
+body {
+    background-color: #141414;
+    color: #fff;
+    margin: 0 25px;
+}
+
+.netflixLogo {
+    width: 100px;
+}
+
+.profileImg img {
+    object-fit: cover;
+    width: 30px;
+    height: 30px;
+}
+
+.genresBtn {
+    border: 1px solid white;
+    background-color: black;
+    margin-left: 35px;
+    border-radius: 0;
+    gap: 15px;
+    padding: 0 10px;
+}
+
+.iconTvShows {
+    border: 1px solid white;
+    padding: 5px 10px;
+}
+
+.movies img {
+    width: 100%;
+}
+
+.movies-row {
+    flex-wrap: nowrap;
+    overflow: hidden;
+    gap: 5px;
+}
+
+main h4 {
+    margin-bottom: 10px;
+}
+
+
+
+footer {
+    margin-top: 150px;
+}
+
+#totalFooter {
+    max-width: 65%;
+    margin: auto;
+    color: rgb(153, 151, 151);
+}
+
+.iconsFooter {
+    margin-bottom: 5px;
+}
+
+.iconsFooter a {
+    color: rgb(153, 151, 151);
+   font-size: 1.5em;
+   margin-right: 10px;
+}
+
+.contact ul {
+    padding: 0;
+    overflow: hidden;
+}
+
+.contact ul li {
+    font-size: 0.8em;
+}
+
+#totalFooter button {
+    background-color: transparent;
+    color: rgb(153, 151, 151);
+    border: solid 1.5px rgb(153, 151, 151);
+    margin: 5px 0 10px 0;
+    padding: 5px;
+    font-size: 0.8em;
+}
+
+#totalFooter p {
+    font-size: 0.8em;
+}
